@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>치이카와 with mingamza</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <div class="hud">
+      <div class="title-wrap">
+        <span class="app-badge">치이카와 with mingamza</span>
+      </div>
+      <div class="score-group">
+        <div class="score-badge">거리: <span id="distanceText">0</span>m</div>
+        <div class="score-badge">최고기록: <span id="bestText">0</span>m</div>
+        <div class="score-badge">속도: <span id="speedText">1.0</span>x</div>
+      </div>
+      <div class="controls-top">
+        <button class="btn-small" id="soundBtn" type="button">소리: ON</button>
+        <button class="btn-small" id="restartTopBtn" type="button">다시 시작</button>
+      </div>
+    </div>
+
+    <div class="canvas-wrap" id="gameBox">
+      <canvas id="gameCanvas" width="960" height="540"></canvas>
+    </div>
+
+    <div class="mobile-pad">
+      <button class="pad-btn" id="duckBtn" type="button">웅크리기 (↓)</button>
+      <button class="pad-btn" id="jumpBtn" type="button">점프 / 2단 (↑ / Space)</button>
+    </div>
+
+    <div class="help-text">
+      점프·2단점프: <b>Space</b> / <b>↑</b> / <b>화면 클릭·터치</b> &nbsp;|&nbsp; 웅크리기: <b>↓</b> (길게 누르기)
+    </div>
+  </div>
+
+  <script src="./game.js"></script>
+</body>
+</html>
